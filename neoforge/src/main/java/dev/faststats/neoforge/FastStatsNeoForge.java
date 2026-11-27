@@ -94,7 +94,8 @@ public final class FastStatsNeoForge {
                     appendNeoForgeData(metrics, mod, client ? "NeoForge Client" : "NeoForge");
                 })
                 .onReady(context -> {
-                    if (!client && config.preSubmissionStart(loggerFactory)) ((SimpleContext) context).startSubmission();
+                    if (!client && config.preSubmissionStart(loggerFactory))
+                        ((SimpleContext) context).startSubmission();
                 })
                 .onShutdown(FastStatsRegistry.instance()::unregister)
                 .onBuild((context, builder) -> {

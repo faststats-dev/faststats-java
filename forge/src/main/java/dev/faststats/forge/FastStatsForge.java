@@ -88,7 +88,8 @@ public final class FastStatsForge {
                     metrics.addProperty("server_type", client ? "Forge Client" : "Forge");
                 })
                 .onReady(context -> {
-                    if (!client && config.preSubmissionStart(loggerFactory)) ((SimpleContext) context).startSubmission();
+                    if (!client && config.preSubmissionStart(loggerFactory))
+                        ((SimpleContext) context).startSubmission();
                 })
                 .onShutdown(FastStatsRegistry.instance()::unregister)
                 .onBuild((context, builder) -> {

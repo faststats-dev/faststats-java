@@ -50,14 +50,16 @@ Each Minecraft version still gets its own Gradle project, `:<platform>:versions:
 against exactly that version. Their directories in `<platform>/versions` are created by Gradle and only contain build
 output.
 
-The onboarding sources are compiled into the Fabric, Forge and NeoForge projects rather than built on their own. Files that
+The onboarding sources are compiled into the Fabric, Forge and NeoForge projects rather than built on their own. Files
+that
 are identical between onboarding variants only exist in the oldest variant using them. The other variants reference
 them through the `sharedSources` table in `build-logic/src/main/kotlin/faststats.onboarding-sources.gradle.kts`.
 
 ### Naming
 
 - **Variant directories:** the Minecraft version, e.g. `1.21.9` or `26.1`.
-- **Fabric, Forge and NeoForge packages:** the variant with underscores, e.g. `dev.faststats.fabric.compat.v1_21_9`. Each
+- **Fabric, Forge and NeoForge packages:** the variant with underscores, e.g. `dev.faststats.fabric.compat.v1_21_9`.
+  Each
   variant registers its `CompatibilityLayerImpl` in
   `src/main/resources/META-INF/services/dev.faststats.<platform>.compat.CompatibilityLayer`.
 - **Onboarding packages:** the same in every variant, `dev.faststats.screen.minecraft` and
@@ -85,10 +87,10 @@ them through the `sharedSources` table in `build-logic/src/main/kotlin/faststats
    MinecraftVersion("26.4", java = 25, obfuscated = false),
    ```
 
-   - `java`: the Java version the game requires. The code is compiled for it.
-   - `obfuscated`: whether the game is obfuscated and has to be remapped. Versions before 26.1 are.
-   - `fabricApi`: only needed when there is no Fabric API release for exactly this version, e.g.
-     `fabricApi = "26.1.2"`.
+    - `java`: the Java version the game requires. The code is compiled for it.
+    - `obfuscated`: whether the game is obfuscated and has to be remapped. Versions before 26.1 are.
+    - `fabricApi`: only needed when there is no Fabric API release for exactly this version, e.g.
+      `fabricApi = "26.1.2"`.
 
 3. Build the new version:
 
@@ -103,11 +105,13 @@ If it builds, the version is done. It is published with the next release.
 If a version doesn't compile, or needs different behavior, give it its own variant on the platform that changed:
 
 1. Copy the closest older variant, e.g. `fabric/versions/26.1` to `fabric/versions/26.4`.
-2. For Fabric, Forge and NeoForge, rename the package to the new variant, e.g. `v26_1` to `v26_4`, and update the class name
+2. For Fabric, Forge and NeoForge, rename the package to the new variant, e.g. `v26_1` to `v26_4`, and update the class
+   name
    in its `META-INF/services` file.
 3. For onboarding, the new variant only needs the files that change. For every file it takes unchanged from an older
    variant, add it to that file's `sharedSources` entry, or add an entry if the file doesn't have one yet.
 4. Fix the code and build every version from the new one onwards, as they now use the new variant too.
 
-A variant only replaces the code of its own platform. A new Fabric variant doesn't affect Forge, NeoForge or onboarding, and
+A variant only replaces the code of its own platform. A new Fabric variant doesn't affect Forge, NeoForge or onboarding,
+and
 the other way around.
