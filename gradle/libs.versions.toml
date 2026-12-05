@@ -141,7 +141,7 @@ fabric-api-v26x2 = "net.fabricmc.fabric-api:fabric-api:0.153.0+26.2"
 fabric-api-v26x3 = "net.fabricmc.fabric-api:fabric-api:0.153.1+26.3"
 
 [plugins]
-forgegradle = { id = "net.minecraftforge.gradle", version = "7.0.40" }
+forgegradle = { id = "net.minecraftforge.gradle", version = "7.0.41" }
 fabric-loom = { id = "net.fabricmc.fabric-loom", version = "1.15-SNAPSHOT" }
 moddev = { id = "net.neoforged.moddev", version = "2.0.148" }
 shadow = { id = "com.gradleup.shadow", version = "9.6.1" }
