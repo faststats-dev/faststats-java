@@ -1,7 +1,6 @@
 package dev.faststats.hytale;
 
 import com.hypixel.hytale.common.util.java.ManifestUtil;
-import com.hypixel.hytale.server.core.HytaleServer;
 import com.hypixel.hytale.server.core.auth.ServerAuthManager;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.universe.Universe;
@@ -73,7 +72,7 @@ public final class FastStatsHytale {
                 .projectName(plugin.getName())
                 .tokenResource(plugin.getClass().getClassLoader(), plugin.getName())
                 .scheduler((task, initialDelay, period, unit) -> {
-                    @SuppressWarnings("unchecked") final var scheduledTask = (ScheduledFuture<Void>) HytaleServer.SCHEDULED_EXECUTOR
+                    @SuppressWarnings("unchecked") final var scheduledTask = (ScheduledFuture<Void>) plugin.getTaskRegistry()
                             .scheduleAtFixedRate(task, initialDelay, period, unit);
                     return plugin.getTaskRegistry().registerTask(scheduledTask)::unregister;
                 })
