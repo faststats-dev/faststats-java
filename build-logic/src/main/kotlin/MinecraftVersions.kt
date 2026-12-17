@@ -65,6 +65,7 @@ val minecraftVersions = listOf(
     MinecraftVersion("26.1.2", java = 25, obfuscated = false),
     MinecraftVersion("26.2", java = 25, obfuscated = false),
     MinecraftVersion("26.3", java = 25, obfuscated = false),
+    MinecraftVersion("26.4", java = 25, obfuscated = false),
 )
 
 private val platformVersions = mapOf(

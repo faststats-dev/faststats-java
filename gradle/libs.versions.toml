@@ -18,6 +18,7 @@ neoforge-v26x1x1 = "26.1.1.15-beta"
 neoforge-v26x1x2 = "26.1.2.116"
 neoforge-v26x2 = "26.2.0.90"
 neoforge-v26x3 = "26.3.0.76"
+neoforge-v26x4 = "26.4.0.34-beta"
 
 # Forge versions are passed to minecraft.dependency(...) of ForgeGradle
 forge-v1x20x6 = "1.20.6-50.2.14"
@@ -37,6 +38,7 @@ forge-v26x1x1 = "26.1.1-63.0.2"
 forge-v26x1x2 = "26.1.2-64.1.5"
 forge-v26x2 = "26.2-65.1.5"
 forge-v26x3 = "26.3-66.0.12"
+forge-v26x4 = "26.4-67.0.6"
 
 [libraries]
 gson = "com.google.code.gson:gson:2.15.0"
@@ -101,6 +103,7 @@ minecraft-v26x1x1 = "com.mojang:minecraft:26.1.1"
 minecraft-v26x1x2 = "com.mojang:minecraft:26.1.2"
 minecraft-v26x2 = "com.mojang:minecraft:26.2"
 minecraft-v26x3 = "com.mojang:minecraft:26.3-snapshot-1"
+minecraft-v26x4 = "com.mojang:minecraft:26.4"
 
 fabric-api-v1x16x1 = "net.fabricmc.fabric-api:fabric-api:0.18.0+build.387-1.16.1"
 fabric-api-v1x16x2 = "net.fabricmc.fabric-api:fabric-api:0.20.1+build.401-1.16"
@@ -139,9 +142,10 @@ fabric-api-v1x21x11 = "net.fabricmc.fabric-api:fabric-api:0.141.4+1.21.11"
 fabric-api-v26x1x2 = "net.fabricmc.fabric-api:fabric-api:0.153.0+26.1.2"
 fabric-api-v26x2 = "net.fabricmc.fabric-api:fabric-api:0.153.0+26.2"
 fabric-api-v26x3 = "net.fabricmc.fabric-api:fabric-api:0.153.1+26.3"
+fabric-api-v26x4 = "net.fabricmc.fabric-api:fabric-api:0.169.4+26.4"
 
 [plugins]
 forgegradle = { id = "net.minecraftforge.gradle", version = "7.0.40" }
-fabric-loom = { id = "net.fabricmc.fabric-loom", version = "1.15-SNAPSHOT" }
+fabric-loom = { id = "net.fabricmc.fabric-loom", version = "1.19.7" }
 moddev = { id = "net.neoforged.moddev", version = "2.0.148" }
 shadow = { id = "com.gradleup.shadow", version = "9.6.1" }

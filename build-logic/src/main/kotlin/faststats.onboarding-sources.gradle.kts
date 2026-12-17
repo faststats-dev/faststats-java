@@ -50,6 +50,18 @@ val sharedSources = listOf(
         "1.21.4", "java/dev/faststats/screen/minecraft/ConsentScreen.java",
         "1.21.9"
     ),
+    SharedSource(
+        "26.1", "java/dev/faststats/screen/minecraft/mixin/TelemetryInfoScreenMixin.java",
+        "26.4"
+    ),
+    SharedSource(
+        "26.1", "java/dev/faststats/screen/minecraft/mixin/TitleScreenMixin.java",
+        "26.4"
+    ),
+    SharedSource(
+        "26.1", "resources/faststats-onboarding.mixins.json",
+        "26.4"
+    ),
 )
 
 sourceSets.main {

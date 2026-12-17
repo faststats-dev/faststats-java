@@ -26,9 +26,9 @@ Library jars are written to each module's `build/libs` directory. Fabric, Forge 
 published under stable Maven artifact IDs for every supported Minecraft version:
 
 ```text
-dev.faststats.metrics:fabric:<sdk-version>+mc26.3
-dev.faststats.metrics:forge:<sdk-version>+mc26.3
-dev.faststats.metrics:neoforge:<sdk-version>+mc26.3
+dev.faststats.metrics:fabric:<sdk-version>+mc26.4
+dev.faststats.metrics:forge:<sdk-version>+mc26.4
+dev.faststats.metrics:neoforge:<sdk-version>+mc26.4
 ```
 
 Each artifact only declares the Minecraft version it was built for in its `fabric.mod.json`, `mods.toml` or
